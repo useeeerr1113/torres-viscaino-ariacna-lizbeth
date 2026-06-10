@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pedidos - PINK VIBE</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <style>
+        body {
+            background-color: #FFB6C1; /* Rosa claro */
+        }
+        .navbar.bg-primary {
+            background-color: #D81B60 !important; /* Rosa fuerte */
+        }
+        h1, h2, h3, label {
+            color: #880E4F; /* Rosa oscuro */
+        }
+        .table, .bg-white {
+            background-color: #FFF0F5 !important; /* Rosa muy claro para contenedores */
+            border-color: #F06292 !important;
+        }
+        .btn-primary {
+            background-color: #D81B60 !important;
+            border-color: #880E4F !important;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <a class="navbar-brand" href="inicio.html">PINK VIBE</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+            <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+                <li class="nav-item"><a class="nav-link" href="index.html">INICIO</a></li>
+                <li class="nav-item"><a class="nav-link" href="torrespag1.html">ARTICULOS</a></li>
+                <li class="nav-item"><a class="nav-link" href="torrespag2.html">PROMOCIONES</a></li>
+                <li class="nav-item"><a class="nav-link" href="torrespag3.html">TUTORIALES</a></li>
+                <li class="nav-item"><a class="nav-link" href="torrespag4.html">RESEÑAS</a></li>
+                <li class="nav-item active"><a class="nav-link" href="pedidos.html">PEDIDOS</a></li>
+            </ul>
+            <form class="form-inline my-2 my-lg-0">
+                <input class="form-control mr-sm-2" type="search" placeholder="Buscar productos...">
+                <button class="btn btn-outline-light my-2 my-sm-0" type="submit">BUSCAR</button>
+            </form>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col">
+                <table class="table table-bordered bg-white">
+                    <thead class="thead-dark">
+                        <tr>
+                            <th colspan="2" class="text-center">INSTRUCCIONES PARA PEDIDOS</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td width="40%"><strong>Paso 1:</strong> Elige tu producto favorito.</td>
+                            <td>Revisa las páginas de <strong>ARTÍCULOS</strong> y <strong>PROMOCIONES</strong> para encontrar lo que más te guste.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Paso 2:</strong> Completa tus datos de contacto.</td>
+                            <td>Asegúrate de escribir tu correo, dirección y código postal correctamente para la entrega.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Paso 3:</strong> Confirma tu pedido.</td>
+                            <td>Marca la casilla de confirmación antes de enviar el formulario para que podamos procesar tu orden.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-md-8">
+                <div class="border rounded p-4 bg-white">
+                    <font size="10" color="#880E4F"><b>PEDIDOS - DATOS DE ENVÍO</b></font>
+                    <form>
+                        <div class="form-row mt-3">
+                            <div class="form-group col-md-6">
+                                <label for="inputEmail4">Correo</label>
+                                <input type="email" class="form-control" id="inputEmail4" placeholder="correo@ejemplo.com">
+                            </div>
+                            <div class="form-group col-md-6">
+                                <label for="inputPassword4">Contrase&ntilde;a</label>
+                                <input type="password" class="form-control" id="inputPassword4" placeholder="********">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="inputAddress">Direcci&oacute;n</label>
+                            <input type="text" class="form-control" id="inputAddress" placeholder="Calle, número, colonia">
+                        </div>
+                        <div class="form-group">
+                            <label for="inputAddress2">Direcci&oacute;n 2</label>
+                            <input type="text" class="form-control" id="inputAddress2" placeholder="Referencia, interior, etc.">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group col-md-6">
+                                <label for="inputCity">Ciudad</label>
+                                <input type="text" class="form-control" id="inputCity" placeholder="Ej: Tijuana">
+                            </div>
+                            <div class="form-group col-md-4">
+                                <label for="inputState">Estado</label>
+                                <select id="inputState" class="form-control">
+                                    <option selected>Elige...</option>
+                                    <option>Baja California</option>
+                                    <option>Ciudad de México</option>
+                                    <option>Jalisco</option>
+                                    <option>Nuevo León</option>
+                                    <option>Otro</option>
+                                </select>
+                            </div>
+                            <div class="form-group col-md-2">
+                                <label for="inputZip">C&oacute;digo Postal</label>
+                                <input type="text" class="form-control" id="inputZip" placeholder="12345">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="gridCheck">
+                                <label class="form-check-label" for="gridCheck">Confirmar pedido</label>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Datos</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="col-md-4 mt-4 mt-md-0">
+                <table class="table table-bordered bg-white">
+                    <thead class="thead-light">
+                        <tr>
+                            <th class="text-center">DATOS DE ENTREGA</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Horario de atención:</strong> Lunes a Sábado, 9:00 - 18:00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Contacto:</strong> pedidos@pinkvibe.com</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Teléfono:</strong> 55 1234 5678</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Envíos:</strong> Entrega rápida en TIJUANA y envíos a todo México.</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table class="table table-bordered bg-white mt-3">
+                    <thead class="thead-light">
+                        <tr>
+                            <th class="text-center">PRODUCTOS DESTACADOS</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Base para un acabado luminoso y uniforme.</td>
+                        </tr>
+                        <tr>
+                            <td>Rubor suave para un look natural y fresco.</td>
+                        </tr>
+                        <tr>
+                            <td>Gloss hidratante para labios brillantes.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <br>
+    <table width="60%" align="center" border="5">
+        <tr align="center">
+            <td width="10%"><a href="index.html">INICIO</a></td>
+            <td width="10%"><a href="torrespag1.html">ARTICULOS</a></td>
+            <td width="10%"><a href="torrespag2.html">PROMOCIONES</a></td>
+            <td width="10%"><a href="torrespag3.html">TUTORIALES</a></td>
+            <td width="10%"><a href="torrespag4.html">RESEÑAS</a></td>
+            <td width="10%"><a href="pedidos.html">PEDIDOS</a></td>
+        </tr>
+    </table>
+    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+</body>
+</html>
